@@ -89,7 +89,7 @@ jobs:
   coverage:
     runs-on: ubuntu-latest
     container:
-      image: xd009642/tarpaulin:0.37.2@sha256:560177fc98531cdaf3cfc3c2499f67e5a860962fe2e10014528ab8ce938bb942
+      image: xd009642/tarpaulin:0.37.6@sha256:a5a11819372b14e9abb5598c050d59fed1f99efee50167229b7045b198dad897
       options: --security-opt seccomp=unconfined
     steps:
       - uses: actions/checkout@0717577d45739eb3c851188b29f50ed6c0b2194e # v2
